@@ -14,5 +14,5 @@
 ## November 2017
 
 ### v2.0
-* support for native Docker
 * support for Kubernetes
+* support for native Docker
